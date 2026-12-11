@@ -15,6 +15,3 @@ The clock goes to 3 ripple counters. When the 3 bit output formed is equal to 11
 
 Connect a clock to the input and check whether the outputs change accordingly.
 
-## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
