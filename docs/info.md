@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The clock goes to 3 ripple counters. When the 3 bit output formed is equal to 111 or 101, the outputs 0, 1, 2 go high, otherwise low. 
 
 ## How to test
 
-Explain how to use your project
+Connect a clock to the input and check whether the outputs change accordingly.
 
 ## External hardware
 
